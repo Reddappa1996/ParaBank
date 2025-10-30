@@ -1,0 +1,15 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Parabank Test Suite">
+	<listeners>
+		<listener class-name="com.parabank.utilities.ExtentsReportManager" />
+	</listeners>
+
+	<test name="Account Validation Test">
+		<parameter name="os" value="Windows 10" />
+		<parameter name="browser" value="chrome" />
+		<classes>
+			<class name="com.parabank.testcases.OpenAccountTest" />
+			<class name="com.parabank.testcases.RegisterTest" />
+		</classes>
+	</test>
+</suite>
